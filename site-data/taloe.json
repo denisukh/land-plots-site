@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-25T20:25:24Z",
+  "generatedAt": "2026-12-09T12:08:02Z",
   "complete": true,
   "errors": 0,
   "territory": {
@@ -9,43 +9,43 @@
   },
   "counts": {
     "total": 88,
-    "free": 64,
+    "free": 61,
     "booked": 0,
-    "sold": 24
+    "sold": 27
   },
   "plots": [
     {
       "number": "1",
       "cadastralNumber": "24:11:0300305:1389",
-      "status": "free",
-      "statusText": "свободен",
+      "status": "sold",
+      "statusText": "продан",
       "areaM2": 612,
       "areaSotki": 6.12,
       "pricePerM2": 50,
-      "totalPrice": 30600,
-      "priceText": "30 600 ₽"
+      "totalPrice": null,
+      "priceText": null
     },
     {
       "number": "2",
       "cadastralNumber": "24:11:0300305:1390",
-      "status": "free",
-      "statusText": "свободен",
+      "status": "sold",
+      "statusText": "продан",
       "areaM2": 602,
       "areaSotki": 6.02,
       "pricePerM2": 50,
-      "totalPrice": 30100,
-      "priceText": "30 100 ₽"
+      "totalPrice": null,
+      "priceText": null
     },
     {
       "number": "3",
       "cadastralNumber": "24:11:0300305:1391",
-      "status": "free",
-      "statusText": "свободен",
+      "status": "sold",
+      "statusText": "продан",
       "areaM2": 612,
       "areaSotki": 6.12,
       "pricePerM2": 50,
-      "totalPrice": 30600,
-      "priceText": "30 600 ₽"
+      "totalPrice": null,
+      "priceText": null
     },
     {
       "number": "4",
